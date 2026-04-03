@@ -20,7 +20,7 @@ public class App {
 
     public static void main(String[] args) {
         //System.out.println(new App().getGreeting());
-        App app = new App(60000, 40000);
+        App app = new App(60000, 30000);
         app.myName();
         System.out.println(app.getOutcome());
     }
